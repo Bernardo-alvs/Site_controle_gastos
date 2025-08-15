@@ -1,0 +1,32 @@
+body {
+    background-color: #f4f6f9;
+}
+
+h1 {
+    font-weight: bold;
+    color: #0d6efd;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+
+.table thead th {
+    text-align: center;
+}
+
+.table td, .table th {
+    vertical-align: middle;
+    text-align: center;
+}
+
+footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
